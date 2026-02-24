@@ -1,0 +1,1 @@
+# FabIntel-RAG\n\n**FabIntel: Multi-Agent RAG Platform - Multi-modal RAG platform on Azure utilizing LangGraph and Model Context Protocol (MCP).**\n\n## Tech Stack\n- Python\n- LangGraph\n- Azure\n- Pinecone\n- React\n
